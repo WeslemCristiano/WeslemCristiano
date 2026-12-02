@@ -57,8 +57,8 @@ Meu foco é tornar a operação de TI mais estável e eficiente: padronizando am
 ### GitHub
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=WeslemCristiano&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&rank_icon=github" alt="GitHub Stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=WeslemCristiano&layout=compact&theme=github_dark&hide_border=true" alt="Linguagens mais usadas"/>
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=WeslemCristiano&theme=github_dark" alt="GitHub Stats"/>
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=WeslemCristiano&theme=github_dark" alt="Linguagens mais usadas"/>
   <br/>
   <img src="https://streak-stats.demolab.com/?user=WeslemCristiano&theme=github-dark-blue&hide_border=true" alt="GitHub Streak"/>
 </div>
