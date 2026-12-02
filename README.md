@@ -1,71 +1,112 @@
-<h2 align="center">Olá, eu sou Weslem Cristiano 👋</h2>
+# Olá! Eu sou Weslem Cristiano 👋
 
-<p align="center">
-  🎓 Bacharel em Ciência da Computação · UENP &nbsp;|&nbsp; 💼 Analista de Sistemas Júnior
-</p>
+### Analista de Sistemas | Infraestrutura de TI | Automação e Integrações
 
-<p align="center">
-  Apaixonado por tecnologia desde os cinco anos, com foco em infraestrutura de TI, automação de processos e integração de sistemas.
-</p>
+🎓 **Bacharel em Ciência da Computação — UENP**
 
----
+Profissional de tecnologia com experiência em suporte e administração de sistemas corporativos, infraestrutura de TI e análise de processos. Tenho interesse em automação, integração de sistemas e desenvolvimento de soluções tecnológicas que otimizem processos e aumentem a eficiência operacional.
 
-### 💼 Experiência
-
-**Analista de Sistemas Júnior** — Usina Bandeirantes, PR  
-Suporte e administração de sistemas corporativos · Análise de processos · Integração entre sistemas e áreas de negócio · Apoio à infraestrutura de TI
-
-**Técnico de Informática** — Compucel  
-Manutenção de hardware e software · Suporte técnico · Configuração de sistemas operacionais · Infraestrutura de rede
+Busco constantemente aprimorar meus conhecimentos e aplicar tecnologia para resolver problemas reais do dia a dia.
 
 ---
 
-### 🛠 Tecnologias
+## 💼 Experiência Profissional
 
-**Redes & Infraestrutura**  
-TCP/IP · DNS · DHCP · VLANs · MikroTik · Cabeamento Estruturado
+**Analista de Sistemas Júnior | Usina Bandeirantes — PR**
 
-**Automação & Ferramentas**  
-Docker · Git · GitHub · n8n · APIs · Integrações
+- Suporte técnico e administração de sistemas corporativos.
+- Atendimento e resolução de incidentes relacionados a sistemas e infraestrutura.
+- Análise de processos e identificação de oportunidades de melhoria.
+- Configuração, implantação e manutenção de aplicações corporativas.
+- Apoio à integração entre sistemas e setores da empresa.
+- Administração e suporte de ferramentas de gestão de chamados e ativos de TI.
 
-**Banco de Dados**  
-MySQL · PostgreSQL · Modelagem de Dados
+**Técnico de Informática | Compucel**
 
-**Desenvolvimento**
-
-<div style="display: inline_block">
-  <img align="center" alt="Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-  <img align="center" alt="JavaScript" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="C" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg">
-  <img align="center" alt="Java" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg">
-  <img align="center" alt="HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="C#" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg">
-</div>
+- Manutenção preventiva e corretiva de computadores.
+- Diagnóstico de problemas de hardware e software.
+- Instalação e configuração de sistemas operacionais.
+- Configuração e manutenção de redes de computadores.
+- Suporte técnico e atendimento ao usuário.
 
 ---
 
-### 📈 GitHub Stats
+## 🛠️ Tecnologias e Conhecimentos
 
-<div align="center">
-  <a href="https://github.com/WeslemCristiano">
-    <img height="150em" src="https://github-readme-stats.vercel.app/api?username=WeslemCristiano&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-    <img height="150em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=WeslemCristiano&layout=compact&langs_count=7&theme=tokyonight"/>
-  </a>
-</div>
+**Infraestrutura e Redes**
+
+- TCP/IP, DNS, DHCP e VLANs
+- MikroTik e redes de computadores
+- Cabeamento estruturado
+- Windows e Linux
+- Administração e suporte de ambientes corporativos
+
+**Automação e Integrações**
+
+- Docker
+- n8n
+- APIs REST
+- Git e GitHub
+- Automação de processos
+
+**Banco de Dados**
+
+- MySQL
+- PostgreSQL
+- Modelagem e consultas SQL
+
+**Linguagens e Desenvolvimento**
+
+- Python
+- JavaScript
+- Java
+- C e C#
+- HTML5 e CSS3
 
 ---
 
-### 🔗 Contato
+## 🚀 Projetos e Interesses
 
-<div>
-  <a href="https://www.linkedin.com/in/weslem-cristiano-de-oliveira-0808451b0/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:cristianoweslem9@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://www.instagram.com/weslem_cristiano/" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-  </a>
-</div>
+- Automação de processos e rotinas administrativas.
+- Integração entre sistemas utilizando APIs.
+- Infraestrutura e administração de redes.
+- Desenvolvimento de ferramentas para otimização de processos.
+- Robótica educacional e projetos com Arduino.
+
+---
+
+## 📊 GitHub Statistics
+
+\<div align="center">
+
+\<img height="165em" src="[https://github-readme-stats.vercel.app/api?username=WeslemCristiano&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=WeslemCristiano\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)"/>
+
+\<img height="165em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=WeslemCristiano&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=WeslemCristiano\&layout=compact\&theme=tokyonight\&hide_border=true)"/>
+
+\</div>
+
+---
+
+## 📫 Contato
+
+\<div align="left">
+
+\<a href="[https://www.linkedin.com/in/weslem-cristiano-de-oliveira-0808451b0/](https://www.linkedin.com/in/weslem-cristiano-de-oliveira-0808451b0/)">
+\<img src="[https://img.shields.io/badge/LinkedIn-Perfil%20Profissional-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Perfil%20Profissional-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
+\</a>
+
+\<a href="mailto\:cristianoweslem9\@gmail.com">
+\<img src="[https://img.shields.io/badge/Gmail-Contato-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-Contato-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />
+\</a>
+
+\<a href="[https://www.instagram.com/weslem_cristiano/](https://www.instagram.com/weslem_cristiano/)"> \<img src="[https://img.shields.io/badge/Instagram-Perfil-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-Perfil-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" /> \</a>
+
+\</div>
+
+---
+
+\<div align="center">
+
+**"Transformando problemas em soluções através da tecnologia."**
+
+\</div>
